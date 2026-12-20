@@ -1,5 +1,7 @@
 # hk-open-data-mcp 🇭🇰
 
+[![Stars](https://img.shields.io/github/stars/gentle-hui-grok/hk-open-data-mcp?style=flat)](https://github.com/gentle-hui-grok/hk-open-data-mcp/stargazers) [![Release](https://img.shields.io/github/v/release/gentle-hui-grok/hk-open-data-mcp)](https://github.com/gentle-hui-grok/hk-open-data-mcp/releases) [![License: MIT](https://img.shields.io/github/license/gentle-hui-grok/hk-open-data-mcp)](https://github.com/gentle-hui-grok/hk-open-data-mcp/blob/main/LICENSE)
+
 [![gentle-hui-grok/hk-open-data-mcp MCP server](https://glama.ai/mcp/servers/gentle-hui-grok/hk-open-data-mcp/badges/score.svg)](https://glama.ai/mcp/servers/gentle-hui-grok/hk-open-data-mcp)
 
 **Give your AI agent live Hong Kong data.** An [MCP](https://modelcontextprotocol.io)
