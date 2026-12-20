@@ -1,5 +1,7 @@
 # hk-open-data-mcp 🇭🇰
 
+[![gentle-hui-grok/hk-open-data-mcp MCP server](https://glama.ai/mcp/servers/gentle-hui-grok/hk-open-data-mcp/badges/score.svg)](https://glama.ai/mcp/servers/gentle-hui-grok/hk-open-data-mcp)
+
 **Give your AI agent live Hong Kong data.** An [MCP](https://modelcontextprotocol.io)
 server that connects Claude, Codex, Cursor and other AI tools to official
 Hong Kong open data — weather, forecasts, typhoon/rainstorm warnings and
